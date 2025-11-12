@@ -1,0 +1,16 @@
+"venv/"  
+venv/
+__pycache__/
+*.pyc
+*.pyd
+*.dll
+*.so
+*.zip
+venv/
+__pycache__/
+*.pyd
+*.dll
+*.mp4
+*.zip
+*.pt
+*.h5
